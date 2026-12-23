@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>নানাসর পাঠশালা | Nanasar Pathshala: ABC, অআকখ, 123 learning app for kids</title>
+<meta name="description" content="Nanasar Pathshala (নানাসর পাঠশালা): a free learning app for children aged 3 to 6. Bangla and English alphabet (অআকখ, ABC), numbers 1 to 100, early math, letter tracing, step by step drawing, nursery rhymes, Arabic letters Alif Ba Ta, and checked kids videos, with Nanasar the dinosaur. Android, Windows, Linux and the web. Free, no ads.">
+<meta name="keywords" content="nanasar pathshala, নানাসর পাঠশালা, kids learning app, learning app for kids, educational games, preschool, kindergarten, nursery, toddler, ABC, alphabet, phonics, letter tracing, handwriting, numbers, 123, counting, math for kids, shapes, colours, drawing for kids, coloring, nursery rhymes, kids videos, Bangla alphabet, Bengali alphabet, bornomala, Bangla learning, Arabic alphabet, alif ba ta, Islamic kids, শিশু শিক্ষা, বাচ্চাদের শিক্ষা, বাচ্চাদের খেলা, বাংলা বর্ণমালা, স্বরবর্ণ, ব্যঞ্জনবর্ণ, অ আ ক খ, বাংলা সংখ্যা, ছড়া, ছবি আঁকা, গণিত, আরবি হরফ, আলিফ বা তা, প্লে গ্রুপ, নার্সারি">
+<meta property="og:title" content="নানাসর পাঠশালা | Nanasar Pathshala">
+<meta property="og:description" content="ABC, অআকখ, 123, math, drawing and rhymes for kids with Nanasar the dinosaur. Free, no ads.">
+<meta property="og:image" content="share.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: "Baloo Da 2"; src: url("BalooDa2.ttf") format("truetype"); font-weight: 400 800; font-display: swap; }
+:root { --ink: #2a1640; --sun: #ffd84a; --berry: #ff4f8b; --grape: #9b6bff; --leaf: #5cc23c; --sky: #58b6ff; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Baloo Da 2", "Noto Sans Bengali", system-ui, sans-serif; color: var(--ink); background: linear-gradient(var(--sky), #bfe8ff 640px, #fff8e1 1000px) no-repeat, #fff8e1; line-height: 1.5; overflow-x: hidden; }
+body.en [data-l="bn"], body.bn [data-l="en"] { display: none !important; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 16px 16px 40px; }
+header { display: flex; align-items: center; gap: 14px; }
+header img { width: 76px; height: 76px; border-radius: 20px; border: 3px solid var(--ink); box-shadow: 0 4px 0 var(--ink); rotate: -5deg; }
+h1 { margin: 0; font-size: clamp(32px, 6vw, 52px); line-height: 1.05; color: #fff; text-shadow: 0 4px 0 var(--ink), 2px 0 0 var(--ink), -2px 0 0 var(--ink), 0 -2px 0 var(--ink); }
+.tag { margin: 4px 0 0; font-weight: 700; font-size: 18px; }
+.sw { margin-left: auto; display: flex; gap: 6px; align-self: flex-start; }
+.sw button { border: 2.5px solid var(--ink); border-radius: 999px; background: #fff; padding: 2px 14px; font: inherit; font-weight: 700; cursor: pointer; }
+body.bn .sw [data-k="bn"], body.en .sw [data-k="en"] { background: var(--ink); color: #fff; }
+.hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; align-items: center; margin: 22px 0 10px; }
+.hero p.big { font-size: 21px; margin: 0 0 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.chips b { background: #fff; border: 2.5px solid var(--ink); border-radius: 14px; padding: 1px 12px 0; box-shadow: 0 3px 0 var(--ink); }
+.phones { position: relative; height: 430px; }
+.phones img { position: absolute; width: 210px; border: 5px solid var(--ink); border-radius: 28px; box-shadow: 0 8px 0 var(--ink); background: var(--ink); }
+.phones img:first-child { left: 8%; top: 40px; rotate: -7deg; }
+.phones img:last-child { right: 6%; top: 0; rotate: 6deg; }
+.btns { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 8px 0 8px; }
+.btns a { display: block; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 20px; text-align: center; border: 3px solid var(--ink); border-radius: 18px; padding: 10px 10px 12px; box-shadow: 0 5px 0 var(--ink); background: #fff; }
+.btns a:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); }
+.btns small { display: block; font-size: 14px; font-weight: 600; opacity: .8; }
+.btns .play { background: var(--sun); } .btns .and { background: #9be27a; } .btns .win { background: #a6e3ff; } .btns .lin { background: #ffc7dd; }
+.more { font-size: 15px; margin: 6px 0 0; } .more a { color: var(--ink); }
+h2 { font-size: clamp(24px, 4vw, 32px); margin: 34px 0 12px; }
+.shots { display: flex; gap: 14px; overflow-x: auto; padding: 4px 4px 14px; scroll-snap-type: x mandatory; }
+.shots img { height: 380px; border: 4px solid var(--ink); border-radius: 22px; box-shadow: 0 6px 0 var(--ink); scroll-snap-align: start; }
+body.en .shots img { height: 300px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+.card { background: #fff; border: 3px solid var(--ink); border-radius: 22px; box-shadow: 0 5px 0 var(--ink); padding: 14px 18px 16px; position: relative; overflow: hidden; }
+.card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 9px; background: var(--c, var(--sun)); border-bottom: 2px solid var(--ink); }
+.card h3 { margin: 8px 0 4px; font-size: 21px; }
+.card p { margin: 0; }
+.guide { display: flex; gap: 18px; align-items: center; background: var(--grape); color: #fff; border: 3px solid var(--ink); border-radius: 26px; box-shadow: 0 6px 0 var(--ink); padding: 18px 22px; margin-top: 30px; }
+.guide h2 { margin: 0 0 4px; color: #fff; text-shadow: 0 3px 0 var(--ink); }
+.guide p { margin: 0 0 10px; }
+.guide a { display: inline-block; background: #fff; color: var(--ink); text-decoration: none; font-weight: 800; border: 3px solid var(--ink); border-radius: 14px; padding: 4px 16px; box-shadow: 0 4px 0 var(--ink); }
+footer { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 34px; opacity: .85; }
+footer a { color: inherit; }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .phones { height: 360px; overflow: hidden; } .phones img { width: 170px; } .guide { flex-direction: column; text-align: center; } }
+@media (max-width: 560px) { header { flex-wrap: wrap; } header .sw { order: -1; width: 100%; justify-content: flex-end; } header img { width: 64px; height: 64px; } .hero p.big { font-size: 19px; } }
+</style>
+</head>
+<body class="bn">
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <div><h1><span data-l="bn">নানাসর পাঠশালা</span><span data-l="en">Nanasar Pathshala</span></h1>
+      <p class="tag"><span data-l="bn">খেলতে খেলতে শেখা, বন্ধু ডাইনোসর নানাসরের সাথে</span><span data-l="en">Learning through play, with Nanasar the dinosaur</span></p></div>
+    <div class="sw"><button data-k="bn" type="button">বাংলা</button><button data-k="en" type="button">English</button></div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="big" data-l="bn">৩ থেকে ৬ বছরের শিশুর জন্য ফ্রি শেখার অ্যাপ। বাংলা আর ইংরেজি বর্ণমালা, ১০০ পর্যন্ত সংখ্যা, গণিত, হাতের লেখা, ছবি আঁকা, ছড়া আর বাছাই করা ভিডিও। সব কথা নানাসর বলে দেয়, তাই পড়তে না জানলেও শিশু নিজে খেলতে পারে।</p>
+      <p class="big" data-l="en">A free learning app for children aged 3 to 6. Bangla and English letters, numbers to 100, early math, writing, drawing, rhymes and checked videos. Nanasar says every word, so a child can play before they can read.</p>
+      <div class="chips"><b>অ আ ক খ</b><b>ABC abc</b><b>১২৩ 123</b><b data-l="bn">গণিত</b><b data-l="en">Math</b><b data-l="bn">ছবি আঁকা</b><b data-l="en">Drawing</b><b data-l="bn">ছড়া</b><b data-l="en">Rhymes</b><b>আলিফ বা তা</b></div>
+      <div class="btns">
+        <a class="play" href="play/"><span data-l="bn">▶ ব্রাউজারে খেলো</span><span data-l="en">▶ Play in the browser</span><small data-l="bn">যেকোনো কম্পিউটার বা ট্যাবলেট</small><small data-l="en">any computer or tablet</small></a>
+        <a class="and" href="https://github.com/riadul/nanasar-pathshala-download/releases/latest/download/NanasarPathshala.apk"><span data-l="bn">অ্যান্ড্রয়েড (APK)</span><span data-l="en">Android (APK)</span><small>Android 7+</small></a>
+        <a class="win" href="https://github.com/riadul/nanasar-pathshala-download/releases/latest/download/NanasarPathshala-Setup-x64.exe"><span data-l="bn">উইন্ডোজ</span><span data-l="en">Windows</span><small>Windows 10 / 11</small></a>
+        <a class="lin" href="https://snapcraft.io/nanasar-pathshala"><span data-l="bn">লিনাক্স (স্ন্যাপ)</span><span data-l="en">Linux (Snap Store)</span><small>sudo snap install nanasar-pathshala</small></a>
+      </div>
+      <p class="more"><span data-l="bn">আরও:</span><span data-l="en">Also:</span>
+        <a href="https://riadul-abacus.itch.io/nanasar-pathshala">itch.io</a> |
+        <a href="https://github.com/riadul/nanasar-pathshala-download/releases/latest/download/NanasarPathshala-linux-x86_64.AppImage">AppImage</a> |
+        <a href="https://github.com/riadul/nanasar-pathshala-download/releases/latest/download/nanasar-pathshala_amd64.deb">.deb</a> |
+        <a href="https://github.com/riadul/nanasar-pathshala-download/releases"><span data-l="bn">সব সংস্করণ</span><span data-l="en">all versions</span></a></p>
+    </div>
+    <div class="phones"><img src="shots/bn-01-home.jpg" alt=""><img src="shots/bn-04-praise.jpg" alt=""></div>
+  </div>
+
+  <h2><span data-l="bn">ভেতরে কী আছে</span><span data-l="en">What is inside</span></h2>
+  <div class="shots" data-l="bn"><img src="shots/bn-04-praise.jpg" alt=""><img src="shots/bn-05-win.jpg" alt=""><img src="shots/bn-07-pictures.jpg" alt=""><img src="shots/bn-09-rhyme.jpg" alt=""><img src="shots/bn-10-videos.jpg" alt=""><img src="shots/bn-11-faith.jpg" alt=""><img src="shots/bn-12-guide.jpg" alt=""></div>
+  <div class="shots" data-l="en"><img src="shots/en-01-home.jpg" alt=""><img src="shots/en-04-praise.jpg" alt=""><img src="shots/en-05-win.jpg" alt=""><img src="shots/en-08-draw.jpg" alt=""><img src="shots/en-07-pictures.jpg" alt=""><img src="shots/en-09-rhyme.jpg" alt=""><img src="shots/en-10-videos.jpg" alt=""><img src="shots/en-02-path.jpg" alt=""></div>
+
+  <div class="grid">
+    <div class="card" style="--c:#ff9ec7"><h3 data-l="bn">বর্ণমালা আর সংখ্যা</h3><h3 data-l="en">Letters and numbers</h3><p data-l="bn">স্বরবর্ণ, ব্যঞ্জনবর্ণ, ABC, abc, ১ থেকে ১০০। ছোট ছোট ধাপ, পরের পাঠ নিজেই শুরু হয়, ভুল হওয়া বর্ণ বেশি আসে।</p><p data-l="en">Bangla vowels and consonants, ABC, abc, 1 to 100. Small steps, the next lesson starts by itself, tricky letters come back more often.</p></div>
+    <div class="card" style="--c:#7fd6ff"><h3 data-l="bn">৮টা খেলা</h3><h3 data-l="en">8 games</h3><p data-l="bn">বুদবুদ, খেলনা তীর-ধনুক, ইট ভাঙা, নানাসরকে খাওয়াও, জোড়া মেলাও, রকেট টাইপ, ডিম গোনা, বলে দেখাও।</p><p data-l="en">Bubbles, toy bow, bricks, Feed Nanasar, find the pairs, typing rocket, counting eggs, say it aloud.</p></div>
+    <div class="card" style="--c:#9be27a"><h3 data-l="bn">গণিতের কোণ</h3><h3 data-l="en">Math corner</h3><p data-l="bn">আকার, রং, বেশি কম, যোগ, বিয়োগ, নকশা, সংখ্যার ট্রেন। শিশুর মতো করে সহজ বা কঠিন হয়।</p><p data-l="en">Shapes, colours, more or less, adding, taking away, patterns, the number train. Easier or harder as the child needs.</p></div>
+    <div class="card" style="--c:#ffb36b"><h3 data-l="bn">লেখা আর আঁকা</h3><h3 data-l="en">Writing and drawing</h3><p data-l="bn">আঙুলে বর্ণ লেখা, বাদ যাওয়া অংশটা জ্বলে ওঠে। ২৮টা ছবি ধাপে ধাপে আঁকা আর রং করা।</p><p data-l="en">Trace letters with a finger; a missing piece glows. 28 pictures to draw step by step and colour in.</p></div>
+    <div class="card" style="--c:#c7a6ff"><h3 data-l="bn">ছড়া আর ভিডিও</h3><h3 data-l="en">Rhymes and videos</h3><p data-l="bn">১৮টা ছড়া পুতুলনাচের কার্টুনে। ছোটদের চ্যানেল থেকে বাছাই করা ১৬৩৫টা ভিডিও, দিনের সময়সীমাসহ।</p><p data-l="en">18 rhymes as puppet cartoons. 1635 checked videos from made-for-kids channels, with a daily time limit.</p></div>
+    <div class="card" style="--c:#8fe0c8"><h3 data-l="bn">ধর্ম আর ভালো অভ্যাস</h3><h3 data-l="en">Faith and good manners</h3><p data-l="bn">আব্বু-আম্মু বাছবেন: ইসলাম (আলিফ বা তা, ছোট দোয়া), হিন্দু, খ্রিস্টান, বৌদ্ধ, অথবা কোনোটাই না।</p><p data-l="en">Chosen by the parents: Islam (Alif Ba Ta, short duas), Hindu, Christian, Buddhist, or none.</p></div>
+  </div>
+
+  <div class="guide">
+    <div><h2 data-l="bn">আব্বু-আম্মুর গাইড</h2><h2 data-l="en">Guide for parents</h2>
+      <p data-l="bn">প্রতিটা অংশ কীভাবে চলে, সেটিংস, আর এআই শিক্ষক কীভাবে চালু করবেন, সব এক জায়গায়। অ্যাপের ভেতরেও আছে।</p>
+      <p data-l="en">How every part works, the settings, and how to set up the AI teacher, all in one place. It is inside the app too.</p>
+      <a href="guide/"><span data-l="bn">গাইড পড়ুন</span><span data-l="en">Read the guide</span></a></div>
+  </div>
+
+  <footer>
+    <span data-l="bn">ফ্রি, কোনো বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই</span><span data-l="en">Free, no ads, no account</span> |
+    <a href="privacy/"><span data-l="bn">গোপনীয়তা</span><span data-l="en">Privacy</span></a> |
+    <a href="https://abacusitbd.com">Abacus IT</a>
+  </footer>
+</div>
+<script>
+const set = (l) => { document.body.className = l; document.documentElement.lang = l; try { localStorage.setItem("np-site-lang", l); } catch {} };
+document.querySelectorAll(".sw button").forEach((b) => b.addEventListener("click", () => set(b.dataset.k)));
+const saved = (() => { try { return localStorage.getItem("np-site-lang"); } catch { return null; } })();
+const bd = /^bn/i.test(navigator.language) || Intl.DateTimeFormat().resolvedOptions().timeZone === "Asia/Dhaka";
+set(/[?&]lang=en/.test(location.search) ? "en" : /[?&]lang=bn/.test(location.search) ? "bn" : saved || (bd ? "bn" : "en"));
+</script>
+</body>
+</html>
